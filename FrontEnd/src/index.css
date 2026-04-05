@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-dark bg-light antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary rounded-full;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary hover:bg-blue-900 text-white rounded-lg px-6 py-3 font-semibold transition-all duration-200 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary hover:bg-orange-600 text-white rounded-lg px-6 py-3 font-semibold transition-all duration-200 active:scale-95;
+  }
+
+  .btn-outline {
+    @apply border-2 border-primary text-primary hover:bg-primary hover:text-white rounded-lg px-6 py-3 font-semibold transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-card hover:shadow-card-hover transition-all duration-300;
+  }
+
+  .input-field {
+    @apply w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent focus:outline-none transition-all duration-200 bg-white text-dark placeholder-gray-400;
+  }
+
+  .badge-deal {
+    @apply bg-green-100 text-green-700 text-xs font-bold px-2 py-1 rounded-full;
+  }
+
+  .badge-hot {
+    @apply bg-red-100 text-red-600 text-xs font-bold px-2 py-1 rounded-full;
+  }
+
+  .badge-new {
+    @apply bg-blue-100 text-primary text-xs font-bold px-2 py-1 rounded-full;
+  }
+
+  .section-title {
+    @apply text-2xl md:text-3xl font-bold text-dark;
+  }
+
+  .section-subtitle {
+    @apply text-gray-500 mt-2;
+  }
+
+  .price-tag {
+    @apply font-bold text-primary;
+  }
+
+  .skeleton {
+    @apply animate-pulse bg-gray-200 rounded;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #003580 0%, #FF6B35 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-gradient {
+    background: linear-gradient(135deg, rgba(0,53,128,0.85) 0%, rgba(255,107,53,0.6) 100%);
+  }
+
+  .glass {
+    @apply backdrop-blur-md bg-white/20 border border-white/30;
+  }
+}
+
+/* Leaflet map fix */
+.leaflet-container {
+  z-index: 1;
+}
+
+/* Swiper custom styles */
+.swiper-pagination-bullet-active {
+  background: #003580 !important;
+}
+
+/* React DatePicker overrides */
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker__input-container input {
+  @apply input-field;
+}
+
+/* React Select overrides */
+.react-select__control {
+  @apply border border-gray-300 rounded-lg min-h-[48px] !important;
+  box-shadow: none !important;
+}
+
+.react-select__control--is-focused {
+  @apply border-primary ring-2 ring-primary ring-opacity-20 !important;
+}
+
+.react-select__option--is-selected {
+  @apply bg-primary !important;
+}
+
+.react-select__option--is-focused {
+  @apply bg-blue-50 !important;
+}
+
+/* Custom Native Date Inputs across Flights, Trains, Buses */
+input[type="date"] {
+  position: relative;
+  cursor: pointer;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  background: transparent;
+  color: transparent;
+}

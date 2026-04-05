@@ -1,0 +1,370 @@
+.bus-results-page {
+  background: #f4f5f6;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+.brp-header {
+  background: #d84e55;
+  color: white;
+  padding: 24px 20px;
+}
+
+.brp-header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.brp-header-content h1 {
+  font-size: 1.5rem;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brp-header-content h1 span {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+.brp-header-content p {
+  margin: 0;
+  font-size: 0.95rem;
+  opacity: 0.9;
+  border-left: 1px solid rgba(255,255,255,0.3);
+  padding-left: 20px;
+}
+
+.brp-modify-btn {
+  margin-left: auto;
+  background: white;
+  color: #d84e55;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.brp-layout {
+  max-width: 1200px;
+  margin: 24px auto;
+  display: flex;
+  gap: 24px;
+  padding: 0 20px;
+  align-items: flex-start;
+}
+
+.brp-sidebar {
+  width: 260px;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  flex-shrink: 0;
+}
+
+.filter-group {
+  margin-bottom: 24px;
+}
+
+.filter-group h3 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.filter-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.filter-checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #d84e55;
+}
+
+.brp-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.brp-date-slider {
+  display: flex;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+  overflow-x: auto;
+}
+
+.brp-date-box {
+  flex: 1;
+  padding: 12px 0;
+  text-align: center;
+  border-right: 1px solid #eee;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 80px;
+}
+
+.brp-date-box:last-child {
+  border-right: none;
+}
+
+.brp-date-box:hover {
+  background: #f8f9fa;
+}
+
+.brp-date-box.active {
+  background: #d84e55;
+  color: white;
+}
+
+.bdb-month { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; }
+.bdb-day { font-size: 1.4rem; font-weight: 700; margin: 2px 0; }
+.bdb-weekday { font-size: 0.75rem; }
+
+.brp-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  color: #444;
+}
+
+.brp-sort {
+  font-size: 0.9rem;
+}
+
+.bus-card-wrapper {
+  margin-bottom: 16px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.bus-card {
+  padding: 20px;
+}
+
+.bc-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.bc-operator-details {
+  flex: 1;
+}
+
+.bc-operator-details h3 {
+  font-size: 1.1rem;
+  margin: 0 0 4px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bc-prime-badge {
+  background: #6a1b9a;
+  color: white;
+  font-size: 0.65rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.bc-bus-type {
+  font-size: 0.8rem;
+  color: #777;
+  margin: 0;
+}
+
+.bc-timings {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 2;
+  justify-content: center;
+}
+
+.bc-time-col {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.bc-time {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.bc-loc {
+  font-size: 0.75rem;
+  color: #888;
+  margin-top: 4px;
+  max-width: 100px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bc-next-day {
+  font-size: 0.7rem;
+  color: #d84e55;
+  vertical-align: super;
+}
+
+.bc-duration {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100px;
+}
+
+.bc-dur-text {
+  font-size: 0.8rem;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.bc-dur-line {
+  width: 100%;
+  height: 1px;
+  background: #ccc;
+  position: relative;
+}
+.bc-dur-line::before, .bc-dur-line::after {
+  content: '';
+  position: absolute;
+  top: -3px;
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: #ccc;
+}
+.bc-dur-line::before { left: 0; }
+.bc-dur-line::after { right: 0; }
+
+.bc-rating-col {
+  flex: 0.8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bc-rating-badge {
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.star-5 { background: #4caf50; }
+
+.bc-reviews {
+  font-size: 0.7rem;
+  color: #007bff;
+  margin-top: 4px;
+  cursor: pointer;
+}
+
+.bc-price-col {
+  flex: 1;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+}
+
+.bc-price-label {
+  font-size: 0.75rem;
+  color: #777;
+}
+
+.bc-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+  margin: 2px 0;
+}
+
+.bc-seats-left {
+  font-size: 0.8rem;
+  color: #4caf50;
+  font-weight: 600;
+}
+
+.bc-hurry {
+  font-size: 0.7rem;
+  color: #d84e55;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.bc-bottom {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bc-amenities {
+  display: flex;
+  gap: 12px;
+}
+
+.bc-amenity-pill {
+  font-size: 0.75rem;
+  color: #666;
+  background: #f8f9fa;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.bc-view-seats-btn {
+  background: #d84e55;
+  color: white;
+  border: none;
+  padding: 8px 24px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.bc-view-seats-btn:hover {
+  background: #b7383e;
+}
+
+.bc-seat-map-container {
+  border-top: 1px solid #e0e0e0;
+  background: #fafafa;
+  padding: 24px;
+}
+
+@media (max-width: 768px) {
+  .brp-layout { flex-direction: column; }
+  .brp-sidebar { width: 100%; }
+  .bc-top { flex-wrap: wrap; gap: 16px; }
+  .bc-operator-details, .bc-price-col { flex: 100%; text-align: left; }
+  .bc-timings { flex: 100%; justify-content: space-between; }
+  .bc-price-col { align-items: flex-start; margin-top: 12px; }
+  .bc-bottom { flex-direction: column; align-items: stretch; gap: 16px; }
+  .bc-amenities { flex-wrap: wrap; }
+}

@@ -1,0 +1,320 @@
+.bus-booking-page {
+  background: #f4f5f6;
+  min-height: 100vh;
+  padding-bottom: 60px;
+  padding-top: 70px;
+}
+
+.bbp-header {
+  background: white;
+  color: #333;
+  padding: 20px 24px;
+  max-width: 1000px;
+  margin: 24px auto 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  box-sizing: border-box;
+}
+
+.bbp-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.bbp-header h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #d84e55;
+}
+
+.bbp-route-info {
+  display: flex;
+  gap: 12px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #666;
+  margin-top: 8px;
+}
+
+.bbp-body {
+  margin-top: 24px;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.bbp-main {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bbp-sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bbp-timer-banner {
+  background: #fff3cd;
+  color: #856404;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #ffeeba;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.bbp-section {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.bbp-section h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 0 0 16px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 12px;
+}
+
+.bbp-subtext {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.passenger-form {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.passenger-form h4 {
+  font-size: 1rem;
+  margin: 0 0 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.bbp-restricted {
+  background: #e91e63;
+  color: white;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.pf-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.pf-grid input, .pf-grid select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.bbp-insurance-banner {
+  background: #e3f2fd;
+  border: 1px solid #90caf9;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.ib-checkbox {
+  display: flex;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.ib-checkbox input {
+  margin-top: 4px;
+  accent-color: #1976d2;
+  width: 18px; height: 18px;
+}
+
+.ib-text strong {
+  display: block;
+  color: #1565c0;
+  margin-bottom: 4px;
+}
+
+.ib-text p {
+  font-size: 0.85rem;
+  color: #555;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.bbp-next-btn, .bbp-pay-btn {
+  width: 100%;
+  padding: 16px;
+  background: #d84e55;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.bbp-next-btn:hover, .bbp-pay-btn:hover {
+  background: #b7383e;
+}
+
+.bbp-back-btn {
+  background: none;
+  border: none;
+  color: #007bff;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 16px;
+  display: block;
+  text-align: center;
+  width: 100%;
+}
+
+.bbp-summary-card, .bbp-points-card, .bbp-cancellation-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.bbp-summary-card h3, .bbp-points-card h3, .bbp-cancellation-card h3 {
+  font-size: 1rem;
+  color: #333;
+  margin: 0 0 16px;
+}
+
+.bsc-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.bsc-total {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #d84e55;
+  margin-top: 12px;
+}
+
+.bd-point {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.bd-point::before {
+  content: '';
+  width: 8px; height: 8px;
+  background: #4caf50;
+  border-radius: 50%;
+  position: absolute;
+  left: -20px;
+  top: 6px;
+}
+
+.bd-dropping::before {
+  background: #d84e55;
+}
+
+.bd-point::after {
+  content: '';
+  width: 2px;
+  height: calc(100% + 16px);
+  background: #ddd;
+  position: absolute;
+  left: -17px;
+  top: 14px;
+}
+.bd-dropping::after { display: none; }
+
+.bd-time { font-weight: 700; color: #333; width: 60px; }
+.bd-loc { color: #555; font-size: 0.9rem; }
+
+.cancel-list {
+  padding-left: 20px;
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.bpp-payment-methods {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.pay-method {
+  padding: 16px;
+  border-bottom: 1px solid #e0e0e0;
+  background: #fafafa;
+  font-weight: 600;
+  color: #333;
+}
+
+.pay-method.active { background: #f0f8ff; border-left: 4px solid #007bff; }
+
+.pay-card-form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pay-card-form input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #f9f9f9;
+}
+
+.pcf-row {
+  display: flex;
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .bbp-body { flex-direction: column-reverse; }
+  .pf-grid { grid-template-columns: 1fr; }
+}
+
+/* PAYMENT METHODS STANDARDIZATION */
+.bbp-secure-badge { font-size: 0.78rem; font-weight: 600; color: #2e7d32; background: #e8f5e9; border-radius: 6px; padding: 4px 10px; display: inline-block; margin-bottom: 16px; }
+.bbp-pay-methods { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.bbp-pay-method { display: flex; align-items: center; gap: 6px; border: 1.5px solid #e0e0e0; border-radius: 8px; padding: 8px 14px; cursor: pointer; font-size: 0.85rem; font-weight: 600; transition: all 0.15s; }
+.bbp-pay-method.selected { border-color: #d84e55; background: #fff0f1; color: #d84e55; }
+.bbp-pay-method:hover { border-color: #d84e55; }
+.bbp-pay-form { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+.bbp-upi-apps { display: flex; gap: 8px; flex-wrap: wrap; }
+.bbp-upi-app { background: #f0f4f8; border: 1px solid #e0e0e0; border-radius: 6px; padding: 6px 12px; font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: all 0.15s; }
+.bbp-upi-app:hover { background: #fff0f1; border-color: #d84e55; color: #d84e55; }
+.bbp-card-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.bbp-pay-btn-new { flex: 2; width: 100%; background: linear-gradient(135deg, #d84e55, #b7383e); color: white; border: none; border-radius: 10px; padding: 14px 20px; font-size: 1rem; font-weight: 800; cursor: pointer; transition: all 0.2s; }
+.bbp-pay-btn-new:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(216,78,85,0.4); }
+.bbp-pay-btn-new:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+.bbp-terms { font-size: 0.72rem; color: #888; text-align: center; margin-top: 8px; }
+.bbp-terms a { color: #d84e55; font-weight: bold; text-decoration: none; }
+.bbp-input { border: 1.5px solid #ddd; border-radius: 8px; padding: 10px 12px; font-size: 0.9rem; outline: none; font-family: inherit; width: 100%; box-sizing: border-box; }
+.bbp-input:focus { border-color: #d84e55; }
+.bbp-select { border: 1.5px solid #ddd; border-radius: 8px; padding: 10px 12px; font-size: 0.9rem; background: white; outline: none; font-family: inherit; width: 100%; box-sizing: border-box; }
+.bbp-select:focus { border-color: #d84e55; }
+.bbp-btn-row { display: flex; gap: 12px; margin-top: 20px; }
+.bbp-back-btn-new { flex: 1; min-width: 120px; background: white; color: #d84e55; border: 1.5px solid #d84e55; border-radius: 10px; padding: 12px; font-size: 0.95rem; font-weight: 700; cursor: pointer; transition: all 0.15s; }
+.bbp-back-btn-new:hover { background: #fff0f1; }
